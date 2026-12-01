@@ -87,16 +87,8 @@ npm install
 **4. Execute o sistema:**
 
 ```bash
-node index.js
+node elojob.js
 ```
-
-Ou, caso exista o script `start` no `package.json`:
-
-```bash
-npm start
-```
-
-> **Obs.:** ajuste o nome do arquivo principal (`index.js`) caso o seu ponto de entrada tenha outro nome.
 
 ## Exemplo de uso
 
@@ -132,13 +124,6 @@ elojob-lol-cli/
 
 Ao escolher a opção de exportação, o sistema gera o arquivo `elojob.html` na raiz do projeto. Basta abri-lo em qualquer navegador para visualizar os serviços cadastrados em um layout de **tema escuro**, com o emblema de cada elo carregado a partir da URL informada no campo `foto`.
 
-## Possíveis melhorias futuras
-
-- Validação mais robusta dos dados de entrada
-- Busca por faixa de preço
-- Ordenação de resultados (por preço, elo ou tempo)
-- Migração da persistência para JSON ou banco de dados (SQLite)
-- Testes automatizados
 
 ## Autor
 
