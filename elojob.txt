@@ -1,0 +1,5 @@
+Elo Job;Bronze;IV;30;2 dias;https://wiki.leagueoflegends.com/en-us/images/Season_2022_-_Bronze.png?bbe9f
+Elo Job;Prata;IV;60;5 dias;https://wiki.leagueoflegends.com/en-us/images/Season_2022_-_Silver.png?46d71
+Elo Job;Ouro;IV;110;12 dias;https://wiki.leagueoflegends.com/en-us/images/Season_2022_-_Gold.png?46d71
+Elo Job;Esmeralda;IV;270;20 dias;https://wiki.leagueoflegends.com/en-us/images/Season_2022_-_Platinum.png?46d71
+Elo Job;Diamante;IV;460;25 dias;https://wiki.leagueoflegends.com/en-us/images/Season_2022_-_Diamond.png?17b04
